@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/icon48.png" alt="" />
+      <div>
+        <h1 data-i18n="extName">网页打码</h1>
+        <div id="host" class="muted"></div>
+      </div>
+    </header>
+
+    <div id="unsupported" class="notice" hidden data-i18n="unsupported">
+      当前页面不支持打码（仅支持 http / https 网页）。
+    </div>
+
+    <main id="main" hidden>
+      <label class="switch-row">
+        <span data-i18n="enableSite">在此网站启用打码</span>
+        <input id="enabled" type="checkbox" class="switch" />
+      </label>
+
+      <button id="pick" class="primary" data-i18n="pickElement">选择要打码的元素</button>
+      <div id="error" class="notice error" hidden></div>
+
+      <div class="blur-row">
+        <span data-i18n="blurStrength">模糊强度</span>
+        <input id="blur" type="range" min="2" max="20" step="1" />
+        <span id="blurVal" class="muted"></span>
+      </div>
+
+      <h2><span data-i18n="rulesHeading">打码规则</span> <span id="count" class="muted"></span></h2>
+      <ul id="rules"></ul>
+      <div id="empty" class="muted empty" data-i18n="emptyRules">
+        还没有规则。点击上方按钮，在页面中点选要隐藏的元素。
+      </div>
+    </main>
+
+    <a id="backup" href="#" class="footer-link" data-i18n="backupLink">
+      备份 / 恢复规则（导出、导入）
+    </a>
+
+    <script src="i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "extName": { "message": "Web Blur" },
+  "extDescription": {
+    "message": "Blur sensitive text and images on web pages for demos and screen sharing. Enable per site or page; hide similar elements at once."
+  },
+  "actionTitle": { "message": "Web Blur" },
+  "optionsTitle": { "message": "Web Blur · Backup & Restore" },
+  "optionsSubtitle": { "message": "Rules are stored only in this browser. Export a backup regularly." },
+  "unsupported": {
+    "message": "Blurring isn't available on this page (only http / https pages are supported)."
+  },
+  "enableSite": { "message": "Enable blurring on this site" },
+  "pickElement": { "message": "Select elements to blur" },
+  "pickErrorPrefix": { "message": "Couldn't start the picker on this page:" },
+  "blurStrength": { "message": "Blur strength" },
+  "rulesHeading": { "message": "Blur rules" },
+  "emptyRules": {
+    "message": "No rules yet. Click the button above and pick an element on the page to hide."
+  },
+  "backupLink": { "message": "Back up / restore rules (export, import)" },
+  "delete": { "message": "Delete" },
+  "tagSite": { "message": "Site-wide" },
+  "tagPage": { "message": "This page $1" },
+  "statusEnabled": { "message": "Enabled" },
+  "statusDisabled": { "message": "Disabled" },
+  "ruleCount": { "message": "Rules: $1" },
+  "currentRules": { "message": "Current rules" },
+  "summary": { "message": "(sites: $1 · rules: $2)" },
+  "noRules": { "message": "No rules yet." },
+  "exportHeading": { "message": "Export" },
+  "exportDesc": { "message": "Save the rules of every site and the blur strength to a JSON file." },
+  "exportButton": { "message": "Export backup file" },
+  "importHeading": { "message": "Import" },
+  "importDesc": {
+    "message": "Restore from a backup file. Imported rules are merged into existing rules; duplicates are skipped and nothing is deleted."
+  },
+  "importButton": { "message": "Choose a backup file to import" },
+  "importResult": { "message": "Import complete: $1 rule(s) added" },
+  "importSkipped": { "message": ", $1 skipped (duplicate or invalid)" },
+  "importFailed": { "message": "Import failed:" },
+  "invalidJson": { "message": "The file isn't valid JSON" },
+  "notBackup": { "message": "This isn't a Web Blur backup file" },
+  "backupFilename": { "message": "web-blur-backup-$1.json" },
+  "pickerHint": { "message": "Blur mode: click the element to blur" },
+  "revealHint": {
+    "message": "Blur is on: double-click blurred content to peek, then double-click again to hide it."
+  },
+  "exitPicker": { "message": "Exit blur mode" },
+  "expandParent": { "message": "⬆ Expand to parent" },
+  "shrink": { "message": "⬇ Shrink" },
+  "matchMode": { "message": "Match mode" },
+  "modeSimilar": { "message": "All similar elements" },
+  "modeSingle": { "message": "Only this one" },
+  "scopeLabel": { "message": "Scope" },
+  "scopeSite": { "message": "Entire site" },
+  "scopePage": { "message": "This page only" },
+  "save": { "message": "Save" },
+  "cancel": { "message": "Cancel" },
+  "savedCount": { "message": "$1 saved · click more elements" },
+  "matchedCount": { "message": "($1 matches)" },
+  "ruleKindSimilar": { "message": "similar" },
+  "ruleKindSingle": { "message": "single" }
+}

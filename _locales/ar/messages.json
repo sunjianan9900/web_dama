@@ -1,0 +1,65 @@
+{
+  "extName": { "message": "تعتيم الصفحة" },
+  "extDescription": {
+    "message": "أخفِ النصوص والصور الحساسة تلقائيًا للعروض ومشاركة الشاشة. فعّله لكل موقع أو صفحة وأخفِ العناصر المماثلة دفعة واحدة."
+  },
+  "actionTitle": { "message": "تعتيم الصفحة" },
+  "optionsTitle": { "message": "تعتيم الصفحة · النسخ الاحتياطي والاستعادة" },
+  "optionsSubtitle": {
+    "message": "تُحفظ القواعد في هذا المتصفح فقط. يُنصح بتصدير نسخة احتياطية بانتظام."
+  },
+  "unsupported": {
+    "message": "التعتيم غير متاح في هذه الصفحة (تدعم صفحات http / https فقط)."
+  },
+  "enableSite": { "message": "تفعيل التعتيم على هذا الموقع" },
+  "pickElement": { "message": "تحديد العناصر المراد تعتيمها" },
+  "pickErrorPrefix": { "message": "تعذّر بدء أداة التحديد في هذه الصفحة:" },
+  "blurStrength": { "message": "شدة التمويه" },
+  "rulesHeading": { "message": "قواعد التعتيم" },
+  "emptyRules": {
+    "message": "لا توجد قواعد بعد. انقر الزر أعلاه واختر عنصرًا في الصفحة لإخفائه."
+  },
+  "backupLink": { "message": "نسخ احتياطي / استعادة القواعد (تصدير، استيراد)" },
+  "delete": { "message": "حذف" },
+  "tagSite": { "message": "كل الموقع" },
+  "tagPage": { "message": "هذه الصفحة $1" },
+  "statusEnabled": { "message": "مفعّل" },
+  "statusDisabled": { "message": "غير مفعّل" },
+  "ruleCount": { "message": "القواعد: $1" },
+  "currentRules": { "message": "القواعد الحالية" },
+  "summary": { "message": "(المواقع: $1 · القواعد: $2)" },
+  "noRules": { "message": "لا توجد أي قواعد بعد." },
+  "exportHeading": { "message": "تصدير" },
+  "exportDesc": { "message": "احفظ قواعد جميع المواقع وشدة التمويه في ملف JSON." },
+  "exportButton": { "message": "تصدير ملف النسخة الاحتياطية" },
+  "importHeading": { "message": "استيراد" },
+  "importDesc": {
+    "message": "استعد من ملف نسخة احتياطية. تُدمج القواعد المستوردة مع القواعد الحالية، وتُتخطى المكررة، ولن تُحذف القواعد الحالية."
+  },
+  "importButton": { "message": "اختيار ملف نسخة احتياطية للاستيراد" },
+  "importResult": { "message": "تم الاستيراد: عدد المضاف $1" },
+  "importSkipped": { "message": "، تم تخطي $1 (مكررة أو غير صالحة)" },
+  "importFailed": { "message": "فشل الاستيراد:" },
+  "invalidJson": { "message": "الملف ليس JSON صالحًا" },
+  "notBackup": { "message": "ليس ملف نسخة احتياطية من تعتيم الصفحة" },
+  "backupFilename": { "message": "page-blur-backup-$1.json" },
+  "pickerHint": { "message": "وضع التعتيم: انقر على العنصر المراد تعتيمه" },
+  "revealHint": {
+    "message": "التعتيم مفعّل: انقر نقرًا مزدوجًا على المحتوى المعتّم لعرضه مؤقتًا، ثم انقر نقرًا مزدوجًا مرة أخرى لإخفائه."
+  },
+  "exitPicker": { "message": "الخروج من وضع التعتيم" },
+  "expandParent": { "message": "⬆ التوسيع إلى العنصر الأب" },
+  "shrink": { "message": "⬇ تصغير" },
+  "matchMode": { "message": "طريقة المطابقة" },
+  "modeSimilar": { "message": "كل العناصر المماثلة" },
+  "modeSingle": { "message": "هذا العنصر فقط" },
+  "scopeLabel": { "message": "نطاق التطبيق" },
+  "scopeSite": { "message": "الموقع بأكمله" },
+  "scopePage": { "message": "هذه الصفحة فقط" },
+  "save": { "message": "حفظ" },
+  "cancel": { "message": "إلغاء" },
+  "savedCount": { "message": "تم حفظ $1 · انقر على عناصر أخرى" },
+  "matchedCount": { "message": "($1)" },
+  "ruleKindSimilar": { "message": "مماثل" },
+  "ruleKindSingle": { "message": "مفرد" }
+}

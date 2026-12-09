@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title data-i18n="optionsTitle">网页打码 · 备份与恢复</title>
+    <link rel="stylesheet" href="popup.css" />
+    <style>
+      body {
+        width: auto;
+        max-width: 640px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      section {
+        margin-top: 24px;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 8px;
+      }
+      .actions button.primary {
+        width: auto;
+        padding: 9px 18px;
+      }
+      #result {
+        margin-top: 10px;
+      }
+      .ok {
+        background: #f0fdf4;
+        color: #15803d;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="icons/icon48.png" alt="" />
+      <div>
+        <h1 data-i18n="optionsTitle">网页打码 · 备份与恢复</h1>
+        <div class="muted" data-i18n="optionsSubtitle">
+          规则只保存在本机浏览器里，建议定期导出备份。
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2><span data-i18n="currentRules">当前规则</span> <span id="summary" class="muted"></span></h2>
+      <ul id="sites"></ul>
+      <div id="empty" class="muted empty" hidden data-i18n="noRules">还没有任何规则。</div>
+    </section>
+
+    <section>
+      <h2 data-i18n="exportHeading">导出</h2>
+      <div class="muted" data-i18n="exportDesc">
+        把所有网站的规则和模糊强度保存成一个 JSON 文件。
+      </div>
+      <div class="actions">
+        <button id="export" class="primary" data-i18n="exportButton">导出备份文件</button>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="importHeading">导入</h2>
+      <div class="muted" data-i18n="importDesc">
+        从备份文件恢复。导入的规则会合并到现有规则中，重复的规则会跳过，不会删除现有规则。
+      </div>
+      <div class="actions">
+        <button id="import" class="primary" data-i18n="importButton">选择备份文件导入</button>
+        <input id="file" type="file" accept=".json,application/json" hidden />
+      </div>
+      <div id="result" class="notice" hidden></div>
+    </section>
+
+    <script src="i18n.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "extName": { "message": "ウェブぼかし" },
+  "extDescription": {
+    "message": "デモ・録画・画面共有時に、Webページ上の機密内容（テキストや画像）を自動でぼかします。サイト/ページごとに有効化し、同種の要素をまとめて隠せます。"
+  },
+  "actionTitle": { "message": "ウェブぼかし" },
+  "optionsTitle": { "message": "ウェブぼかし · バックアップと復元" },
+  "optionsSubtitle": {
+    "message": "ルールはこのブラウザにのみ保存されます。定期的にバックアップを書き出すことをおすすめします。"
+  },
+  "unsupported": {
+    "message": "このページではぼかしを利用できません（http / https のページのみ対応）。"
+  },
+  "enableSite": { "message": "このサイトでぼかしを有効にする" },
+  "pickElement": { "message": "ぼかす要素を選択" },
+  "pickErrorPrefix": { "message": "このページで選択ツールを開始できません：" },
+  "blurStrength": { "message": "ぼかしの強さ" },
+  "rulesHeading": { "message": "ぼかしルール" },
+  "emptyRules": {
+    "message": "ルールはまだありません。上のボタンをクリックし、ページ上で隠す要素を選んでください。"
+  },
+  "backupLink": { "message": "ルールのバックアップ / 復元（書き出し・読み込み）" },
+  "delete": { "message": "削除" },
+  "tagSite": { "message": "サイト全体" },
+  "tagPage": { "message": "このページ $1" },
+  "statusEnabled": { "message": "有効" },
+  "statusDisabled": { "message": "無効" },
+  "ruleCount": { "message": "$1 件" },
+  "currentRules": { "message": "現在のルール" },
+  "summary": { "message": "（$1 サイト、$2 件のルール）" },
+  "noRules": { "message": "ルールはまだありません。" },
+  "exportHeading": { "message": "書き出し" },
+  "exportDesc": {
+    "message": "すべてのサイトのルールとぼかしの強さを JSON ファイルに保存します。"
+  },
+  "exportButton": { "message": "バックアップを書き出す" },
+  "importHeading": { "message": "読み込み" },
+  "importDesc": {
+    "message": "バックアップファイルから復元します。読み込んだルールは既存のルールに統合され、重複はスキップされます。既存のルールは削除されません。"
+  },
+  "importButton": { "message": "バックアップファイルを選んで読み込む" },
+  "importResult": { "message": "読み込み完了：$1 件のルールを追加" },
+  "importSkipped": { "message": "、$1 件をスキップ（重複または無効）" },
+  "importFailed": { "message": "読み込みに失敗しました：" },
+  "invalidJson": { "message": "ファイルが有効な JSON ではありません" },
+  "notBackup": { "message": "ウェブぼかしのバックアップファイルではありません" },
+  "backupFilename": { "message": "web-blur-backup-$1.json" },
+  "pickerHint": { "message": "ぼかしモード：ぼかす要素をクリック" },
+  "revealHint": {
+    "message": "ぼかしが有効です：ぼかした内容をダブルクリックすると一時的に表示され、もう一度ダブルクリックすると再び隠れます。"
+  },
+  "exitPicker": { "message": "ぼかしモードを終了" },
+  "expandParent": { "message": "⬆ 親要素まで広げる" },
+  "shrink": { "message": "⬇ 縮小" },
+  "matchMode": { "message": "マッチ方法" },
+  "modeSimilar": { "message": "同じ種類の要素すべて" },
+  "modeSingle": { "message": "これだけ" },
+  "scopeLabel": { "message": "適用範囲" },
+  "scopeSite": { "message": "サイト全体" },
+  "scopePage": { "message": "このページのみ" },
+  "save": { "message": "保存" },
+  "cancel": { "message": "キャンセル" },
+  "savedCount": { "message": "$1 件保存しました · 続けて他の要素をクリック" },
+  "matchedCount": { "message": "（$1 件）" },
+  "ruleKindSimilar": { "message": "同種" },
+  "ruleKindSingle": { "message": "単一" }
+}

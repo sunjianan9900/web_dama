@@ -1,0 +1,67 @@
+{
+  "extName": { "message": "Flou Web" },
+  "extDescription": {
+    "message": "Floute les textes et images sensibles pour vos démos. Activez par site ou page et masquez d'un coup tous les éléments similaires."
+  },
+  "actionTitle": { "message": "Flou Web" },
+  "optionsTitle": { "message": "Flou Web · Sauvegarde et restauration" },
+  "optionsSubtitle": {
+    "message": "Les règles sont stockées uniquement dans ce navigateur. Pensez à exporter régulièrement une sauvegarde."
+  },
+  "unsupported": {
+    "message": "Le flou n'est pas disponible sur cette page (seules les pages http / https sont prises en charge)."
+  },
+  "enableSite": { "message": "Activer le flou sur ce site" },
+  "pickElement": { "message": "Sélectionner les éléments à flouter" },
+  "pickErrorPrefix": { "message": "Impossible de démarrer le sélecteur sur cette page :" },
+  "blurStrength": { "message": "Intensité du flou" },
+  "rulesHeading": { "message": "Règles de flou" },
+  "emptyRules": {
+    "message": "Aucune règle pour l'instant. Cliquez sur le bouton ci-dessus et sélectionnez un élément à masquer."
+  },
+  "backupLink": { "message": "Sauvegarder / restaurer les règles (export, import)" },
+  "delete": { "message": "Supprimer" },
+  "tagSite": { "message": "Tout le site" },
+  "tagPage": { "message": "Cette page $1" },
+  "statusEnabled": { "message": "Activé" },
+  "statusDisabled": { "message": "Désactivé" },
+  "ruleCount": { "message": "Règles : $1" },
+  "currentRules": { "message": "Règles actuelles" },
+  "summary": { "message": "(sites : $1 · règles : $2)" },
+  "noRules": { "message": "Aucune règle pour l'instant." },
+  "exportHeading": { "message": "Exporter" },
+  "exportDesc": {
+    "message": "Enregistre les règles de tous les sites et l'intensité du flou dans un fichier JSON."
+  },
+  "exportButton": { "message": "Exporter le fichier de sauvegarde" },
+  "importHeading": { "message": "Importer" },
+  "importDesc": {
+    "message": "Restaurez à partir d'un fichier de sauvegarde. Les règles importées sont fusionnées avec les règles existantes ; les doublons sont ignorés et rien n'est supprimé."
+  },
+  "importButton": { "message": "Choisir un fichier de sauvegarde à importer" },
+  "importResult": { "message": "Import terminé : $1 règle(s) ajoutée(s)" },
+  "importSkipped": { "message": ", $1 ignorée(s) (doublon ou invalide)" },
+  "importFailed": { "message": "Échec de l'import :" },
+  "invalidJson": { "message": "Le fichier n'est pas un JSON valide" },
+  "notBackup": { "message": "Ce n'est pas un fichier de sauvegarde Flou Web" },
+  "backupFilename": { "message": "flou-web-sauvegarde-$1.json" },
+  "pickerHint": { "message": "Mode flou : cliquez sur l'élément à flouter" },
+  "revealHint": {
+    "message": "Le flou est actif : double-cliquez sur un contenu flouté pour l'afficher temporairement, puis double-cliquez à nouveau pour le masquer."
+  },
+  "exitPicker": { "message": "Quitter le mode flou" },
+  "expandParent": { "message": "⬆ Étendre au parent" },
+  "shrink": { "message": "⬇ Réduire" },
+  "matchMode": { "message": "Mode de correspondance" },
+  "modeSimilar": { "message": "Tous les éléments similaires" },
+  "modeSingle": { "message": "Seulement celui-ci" },
+  "scopeLabel": { "message": "Portée" },
+  "scopeSite": { "message": "Tout le site" },
+  "scopePage": { "message": "Cette page uniquement" },
+  "save": { "message": "Enregistrer" },
+  "cancel": { "message": "Annuler" },
+  "savedCount": { "message": "$1 enregistrée(s) · cliquez sur d'autres éléments" },
+  "matchedCount": { "message": "($1 éléments)" },
+  "ruleKindSimilar": { "message": "similaire" },
+  "ruleKindSingle": { "message": "unique" }
+}

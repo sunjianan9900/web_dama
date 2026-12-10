@@ -12,9 +12,23 @@
   <img alt="Chrome / Edge" src="https://img.shields.io/badge/Chrome%20%2F%20Edge-supported-4f8cff.svg" />
 </p>
 
+<p align="center">
+  <a href="https://web-dama.pages.dev/"><strong>官网 · Website</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://web-dama.pages.dev/privacy">隐私政策 · Privacy Policy</a>
+</p>
+
 > 点一次，整列同类元素一起隐藏。刷新、滚动、翻页、动态加载，都不会再露出来。
 
 网页打码是一个轻量的 Chrome 扩展（Manifest V3）。它把打码规则保存为 CSS 选择器，通过注入的 `filter: blur()` 让命中的元素保持模糊；规则只保存在本机，不上传任何数据。
+
+## 官网
+
+**[https://web-dama.pages.dev/](https://web-dama.pages.dev/)**
+
+官网提供中文、English、日本語、한국어、العربية 五种语言，包含功能演示、邮件列表交互演示和安装说明。
+
+隐私政策：[https://web-dama.pages.dev/privacy](https://web-dama.pages.dev/privacy)
 
 ## 功能
 
@@ -102,6 +116,7 @@ web_dama/
 - 规则和模糊强度只写入本机 `chrome.storage.local`。
 - 代码完全开源，可自行审计。
 - 卸载扩展会清除规则，建议定期导出备份。
+- 完整隐私政策：[https://web-dama.pages.dev/privacy](https://web-dama.pages.dev/privacy)
 
 | 权限 | 用途 |
 | --- | --- |
